@@ -1,20 +1,20 @@
 {
-  "name": "monosmith",
-  "package": "monosmith",
-  "version": "1.0.0",
-  "title": "مكتبة monosmith — مكتبة monosmith_launcher للغة APL للغة APL",
-  "description": "مكتبة monosmith_launcher للغة APL. كلمات عربية للغة APL تلف حزمة monosmith_launcher.",
-  "entry": "monosmith_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "monosmith"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "monosmith"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-monosmith"
+ "name": "monosmith",
+ "package": "monosmith",
+ "version": "1.0.0",
+ "title": "مكتبة monosmith للغة APL",
+ "description": "مكتبة monosmith_launcher للغة APL. كلمات عربية للغة APL تلف حزمة monosmith_launcher.",
+ "entry": "monosmith_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "monosmith"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "monosmith"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-monosmith"
 }
