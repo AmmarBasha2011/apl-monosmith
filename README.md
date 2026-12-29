@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة monosmith للغة APL
 
 مكتبة monosmith_launcher للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `monosmith_launcher`.
